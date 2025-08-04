@@ -1,7 +1,7 @@
 # Hi there, I'm Rana Ashraf! 👋
 
 ## 🚀 About Me
-I'm a passionate developer and designer with hands-on experience in:
+I'm a developer and designer with hands-on experience in:
 - **Frontend**: Flutter, HTML, CSS, JavaScript
 - **Backend**: PHP
 - **UI/UX Design**: Figma, Photoshop, Illustrator
