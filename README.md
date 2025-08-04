@@ -1,4 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Rana Ashraf! 👋
+
+## 🚀 About Me
+I'm a passionate developer and designer with hands-on experience in:
+- **Frontend**: Flutter, HTML, CSS, JavaScript
+- **Backend**: PHP
+- **UI/UX Design**: Figma, Photoshop, Illustrator
+
+I enjoy creating beautiful and functional applications, combining strong coding skills with creative design.
+
+## 🌟 Skills
+- Flutter & Mobile App Development
+- PHP & Backend APIs
+- Web Technologies (HTML, CSS, JavaScript)
+- UI/UX Design (Figma, Photoshop, Illustrator)
+
+## 📫 Connect with Me
+- [LinkedIn](https://linkedin.com/in/rana-ashraf-64b299362)
 
 <!--
 **RanaAshraf-eng/RanaAshraf-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
