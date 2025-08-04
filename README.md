@@ -9,9 +9,10 @@ I'm a developer and designer with hands-on experience in:
 I enjoy creating beautiful and functional applications, combining strong coding skills with creative design.
 
 ## 🌟 Skills
-- Flutter & Mobile App Development
-- PHP & Backend APIs
-- Web Technologies (HTML, CSS, JavaScript)
+- Flutter & Mobile App Development  
+- PHP & Backend APIs  
+- Web Technologies (HTML, CSS, JavaScript)  
+- Machine Learning with Python  
 - UI/UX Design (Figma, Photoshop, Illustrator)
 
 ## 📫 Connect with Me
